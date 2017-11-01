@@ -1,1 +1,8 @@
-Welcome to the Python_Projects wiki!
+
+Collection and collation of library functions such as 
+
+> pandas 
+
+> numpy  
+
+> ……
