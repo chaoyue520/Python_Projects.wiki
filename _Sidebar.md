@@ -5,4 +5,4 @@
 * [numpy](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html) 
 
 * [常用函数]
-  * [zip](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html) 
+  * [zip](https://github.com/chaoyue520/Python_Projects/wiki/zip()%E5%87%BD%E6%95%B0) 
