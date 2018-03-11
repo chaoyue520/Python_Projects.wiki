@@ -3,3 +3,6 @@
 * [pandas](http://pandas.pydata.org/pandas-docs/stable/api.html)
 
 * [numpy](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html) 
+
+* [常用函数]
+  * [zip](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html) 
